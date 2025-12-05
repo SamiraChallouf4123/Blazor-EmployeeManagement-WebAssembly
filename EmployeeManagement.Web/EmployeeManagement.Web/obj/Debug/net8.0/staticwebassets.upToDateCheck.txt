@@ -1,0 +1,11 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\favicon.png
+wwwroot\icon-192.png
+wwwroot\images\employe1.png
+wwwroot\images\employe2.png
+wwwroot\images\employe3.png
+wwwroot\images\nophoto.png
+wwwroot\index.html
+wwwroot\sample-data\weather.json

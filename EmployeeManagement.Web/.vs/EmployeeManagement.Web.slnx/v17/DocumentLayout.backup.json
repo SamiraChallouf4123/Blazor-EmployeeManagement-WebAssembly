@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDC079A9-52D6-5D39-C37A-6F44C7092F47}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDC079A9-52D6-5D39-C37A-6F44C7092F47}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|solutionrelative:employeemanagement.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.web\\employeemanagement.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\employeemanagement.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDC079A9-52D6-5D39-C37A-6F44C7092F47}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.models\\employeemanagement.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DDC079A9-52D6-5D39-C37A-6F44C7092F47}|EmployeeManagement.Models\\EmployeeManagement.Models.csproj|solutionrelative:employeemanagement.models\\employeemanagement.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.web\\models\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\models\\employeeprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.web\\pages\\employeelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\employeelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.web\\pages\\employeelistbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\pages\\employeelistbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|c:\\users\\hp omen\\source\\repos\\tp_8\\employeemanagement.web\\employeemanagement.web\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F1EDAAD-05F3-4B5E-0768-00A1DBA49479}|EmployeeManagement.Web\\EmployeeManagement.Web.csproj|solutionrelative:employeemanagement.web\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeManagement.Models.csproj",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
+              "RelativeToolTip": "EmployeeManagement.Models\\EmployeeManagement.Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T15:50:24.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeManagement.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "RelativeToolTip": "EmployeeManagement.Web\\EmployeeManagement.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T15:47:43.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeProfile.cs",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Models\\EmployeeProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:43:43.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Program.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:23:31.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeManagement.Models\\Employee.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:25:21.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeManagement.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-30T16:07:06.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T15:18:57.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeList.razor",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EmployeeList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-30T15:17:28.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeListBase.cs",
+              "DocumentMoniker": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "RelativeDocumentMoniker": "EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "ToolTip": "C:\\Users\\HP OMEN\\source\\repos\\Tp_8\\EmployeeManagement.Web\\EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "RelativeToolTip": "EmployeeManagement.Web\\Pages\\EmployeeListBase.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:17:04.013Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
